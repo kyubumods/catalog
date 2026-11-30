@@ -1,8 +1,32 @@
 {
   "format": 1,
-  "generated": "2026-11-30T12:52:20Z",
+  "generated": "2026-11-30T12:52:36Z",
   "name": "Penchev",
   "mods": [
+    {
+      "id": "ascent",
+      "name": "Ascent",
+      "authors": [
+        "Penchev"
+      ],
+      "description": "The progression system reworked to be capped to levels 1 to 100",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "kyubu": "^1.6",
+          "sides": [
+            "client",
+            "server"
+          ],
+          "url": "mods/ascent/ascent-0.5.0.zip",
+          "size": 204071,
+          "sha256": "ee1661fc540ac143d3868268faec2d717f10910cfdc05256825f238d6f76ec07",
+          "dependencies": {},
+          "published": "2026-11-30",
+          "changes": "Level rework is now Ascent. Remove Level rework before you install it; your characters keep working. New: three world difficulties (Normal, Hard, Treacherous), picked at world creation and shown on the world list. Giants such as trolls, yetis and golems have half their usual health. Consumables above your level can no longer be used. Recipes make items of the level you learnt them at. Deleting a world no longer mixes up the world list."
+        }
+      ]
+    },
     {
       "id": "bossbar",
       "name": "BossBar",
