@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-09T20:32:38Z",
+  "generated": "2026-11-30T12:51:31Z",
   "name": "Penchev",
   "mods": [
     {
@@ -176,6 +176,19 @@
           "dependencies": {},
           "published": "2026-11-09",
           "changes": "Mods that need a newer loader API (such as SkillsUnleashed 0.1.3, API 1.4) are no longer refused: ModManager now reads the installed loader's API version instead of assuming 1.2."
+        },
+        {
+          "version": "0.1.5",
+          "kyubu": "^1.6",
+          "sides": [
+            "client"
+          ],
+          "url": "mods/mod_manager/mod_manager-0.1.5.zip",
+          "size": 825050,
+          "sha256": "ea82b5ad5371a1148e3e2709359fe3502ccba2275118c2d7e9ff852371ee7323",
+          "dependencies": {},
+          "published": "2026-11-30",
+          "changes": "The Mods page opens faster the first time: mods that are not in the catalog are no longer read through. Hovering now highlights tabs and rows anywhere on the page."
         }
       ]
     },
