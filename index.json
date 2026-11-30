@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-30T13:09:11Z",
+  "generated": "2026-11-30T13:09:31Z",
   "name": "Penchev",
   "mods": [
     {
@@ -559,16 +559,16 @@
       "authors": [
         "Penchev"
       ],
-      "version": "0.1.5",
+      "version": "0.1.6",
       "description": "The official Cube World Alpha Plus modpack, adds various vanilla-like content to enhance the player's journey",
       "kyubu": "^1.6",
       "mods": {
         "armorer": "0.3.0",
-        "ascent": "0.5.0",
+        "ascent": "0.5.1",
         "bossbar": "0.3.0",
-        "draconix": "0.2.1",
+        "draconix": "0.2.2",
         "emtweaks": "0.1.5",
-        "lovely_options": "0.1.0",
+        "lovely_options": "0.1.1",
         "skills_unleashed": "0.1.6",
         "title_plus": "0.1.1",
         "worldset": "0.1.0"
