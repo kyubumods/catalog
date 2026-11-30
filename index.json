@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-30T12:53:09Z",
+  "generated": "2026-11-30T12:53:21Z",
   "name": "Penchev",
   "mods": [
     {
@@ -187,6 +187,30 @@
           "dependencies": {},
           "published": "2026-11-09",
           "changes": "The join gate is now the Kyubu loader's: with SkillsUnleashed, abilities work in multiplayer again"
+        }
+      ]
+    },
+    {
+      "id": "lovely_options",
+      "name": "LovelyOptions",
+      "authors": [
+        "Penchev"
+      ],
+      "description": "Faster sleeping, faster crafting and idle life regeneration, each switched on per world.",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "kyubu": "^1.6",
+          "sides": [
+            "client",
+            "server"
+          ],
+          "url": "mods/lovely_options/lovely_options-0.1.0.zip",
+          "size": 151881,
+          "sha256": "5c1119dc4356d16f0b94cc11bf242bf93c91f81a3082942e4d90560a1bef26b7",
+          "dependencies": {},
+          "published": "2026-11-30",
+          "changes": "Initial release"
         }
       ]
     },
