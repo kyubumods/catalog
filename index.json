@@ -1,8 +1,32 @@
 {
   "format": 1,
-  "generated": "2026-11-30T12:53:21Z",
+  "generated": "2026-11-30T12:53:32Z",
   "name": "Penchev",
   "mods": [
+    {
+      "id": "armorer",
+      "name": "Armorer",
+      "authors": [
+        "Penchev"
+      ],
+      "description": "Armor and resistance block a share of each hit, with diminishing returns, instead of a flat amount.",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "kyubu": "^1.6",
+          "sides": [
+            "client",
+            "server"
+          ],
+          "url": "mods/armorer/armorer-0.3.0.zip",
+          "size": 110506,
+          "sha256": "ce8d21e382993fd9ade39c58be409fcdaa5452dc7426f384b1e3c20ace9792b7",
+          "dependencies": {},
+          "published": "2026-11-30",
+          "changes": "Initial release"
+        }
+      ]
+    },
     {
       "id": "ascent",
       "name": "Ascent",
