@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-30T13:08:53Z",
+  "generated": "2026-11-30T13:09:11Z",
   "name": "Penchev",
   "mods": [
     {
@@ -250,7 +250,7 @@
       "authors": [
         "Penchev"
       ],
-      "description": "Faster sleeping, faster crafting and idle life regeneration, each switched on per world.",
+      "description": "Adds helpful new options for player's worlds.",
       "versions": [
         {
           "version": "0.1.0",
@@ -265,6 +265,20 @@
           "dependencies": {},
           "published": "2026-11-30",
           "changes": "Initial release"
+        },
+        {
+          "version": "0.1.1",
+          "kyubu": "^1.6",
+          "sides": [
+            "client",
+            "server"
+          ],
+          "url": "mods/lovely_options/lovely_options-0.1.1.zip",
+          "size": 151856,
+          "sha256": "4bc5d001005375f9e63e3959dde203933cb5eed1832ac7f3c5d3e0def240ad2a",
+          "dependencies": {},
+          "published": "2026-11-30",
+          "changes": "New description."
         }
       ]
     },
