@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-30T12:52:36Z",
+  "generated": "2026-11-30T12:52:50Z",
   "name": "Penchev",
   "mods": [
     {
@@ -45,6 +45,32 @@
           "size": 137470,
           "sha256": "9bc3e9806cc7525e92d6ac4afc97f0bac2d746d0aa8a8ecefb598c5f78476512",
           "dependencies": {},
+          "published": "2026-11-30",
+          "changes": "Initial release"
+        }
+      ]
+    },
+    {
+      "id": "draconix",
+      "name": "Draconix",
+      "authors": [
+        "Penchev"
+      ],
+      "description": "A dragon boss that sleeps until players come near, fights with a bite, fire and a leap, and goes back to sleep when left alone.",
+      "versions": [
+        {
+          "version": "0.2.1",
+          "kyubu": "^1.6",
+          "sides": [
+            "client",
+            "server"
+          ],
+          "url": "mods/draconix/draconix-0.2.1.zip",
+          "size": 8487285,
+          "sha256": "c23d1f572a37414b294f9a084fd258a836c88763f495e1aa34dbcdb64884d980",
+          "dependencies": {
+            "emtweaks": "^0.1.4"
+          },
           "published": "2026-11-30",
           "changes": "Initial release"
         }
