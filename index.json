@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-30T12:52:09Z",
+  "generated": "2026-11-30T12:52:20Z",
   "name": "Penchev",
   "mods": [
     {
@@ -234,7 +234,7 @@
       "authors": [
         "Penchev"
       ],
-      "description": "A new fourth ability for every specialization and changes vanilla ones",
+      "description": "A new fourth ability for every specialization.",
       "versions": [
         {
           "version": "0.1.0",
@@ -331,6 +331,22 @@
           },
           "published": "2026-11-09",
           "changes": "Bystanders see the Bow of Light and the Chain of the Deep; Fire Circle ticks get past resistance; placed sounds fade with distance; a ground smoke bomb stuns the nearest enemy"
+        },
+        {
+          "version": "0.1.6",
+          "kyubu": "^1.6",
+          "sides": [
+            "client",
+            "server"
+          ],
+          "url": "mods/skills_unleashed/skills_unleashed-0.1.6.zip",
+          "size": 1597421,
+          "sha256": "4e61347530dad4fcac47d30f30d68f3e90b8afd85ec5444aa917f32ef82d22e0",
+          "dependencies": {
+            "emtweaks": "^0.1"
+          },
+          "published": "2026-11-30",
+          "changes": "Uppercut: a launched enemy no longer hovers and slides above the ground without landing. Taunt: the mark over a very large creature is no longer huge."
         }
       ]
     },
