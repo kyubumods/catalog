@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-30T12:51:31Z",
+  "generated": "2026-11-30T12:51:55Z",
   "name": "Penchev",
   "mods": [
     {
@@ -49,6 +49,19 @@
           "dependencies": {},
           "published": "2026-10-27",
           "changes": "For Cube World Alpha 2013-07-20, the build Kyubu now targets (GameController offsets and symbol addresses ported from 2013-07-02)."
+        },
+        {
+          "version": "0.1.5",
+          "kyubu": "^1.6",
+          "sides": [
+            "client"
+          ],
+          "url": "mods/emtweaks/emtweaks-0.1.5.zip",
+          "size": 311796,
+          "sha256": "bdfef05b66945e6fe3717ce979bd494ed006f0d8690b4a02e878594387f40981",
+          "dependencies": {},
+          "published": "2026-11-30",
+          "changes": "New effects for other mods: small solid pieces that fly off and fall, the game's metal shimmer on chosen blocks, and see-through models that can be made solid. Up to 64 see-through models can be shown at once, up from 16."
         }
       ]
     },
