@@ -1,8 +1,31 @@
 {
   "format": 1,
-  "generated": "2026-11-30T12:51:55Z",
+  "generated": "2026-11-30T12:52:09Z",
   "name": "Penchev",
   "mods": [
+    {
+      "id": "bossbar",
+      "name": "BossBar",
+      "authors": [
+        "Penchev"
+      ],
+      "description": "Boss health bars at the top of the screen, for any mod to use.",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "kyubu": "^1.6",
+          "sides": [
+            "client"
+          ],
+          "url": "mods/bossbar/bossbar-0.3.0.zip",
+          "size": 137470,
+          "sha256": "9bc3e9806cc7525e92d6ac4afc97f0bac2d746d0aa8a8ecefb598c5f78476512",
+          "dependencies": {},
+          "published": "2026-11-30",
+          "changes": "Initial release"
+        }
+      ]
+    },
     {
       "id": "emtweaks",
       "name": "EMTweaks",
