@@ -1,13 +1,18 @@
 id = "cube_world_alpha_plus"
 name = "Cube World Alpha Plus"
-version = "0.1.4"
+version = "0.1.5"
 authors = ["Penchev"]
 description = "The official Cube World Alpha Plus modpack, adds various vanilla-like content to enhance the player's journey"
-kyubu = "^1.4"
+kyubu = "^1.6"
 reset_unlisted = true
 
 [mods]
-emtweaks = "0.1.2"
-skills_unleashed = "0.1.5"
-level_rework = "0.1.2"
+armorer = "0.3.0"
+ascent = "0.5.0"
+bossbar = "0.3.0"
+draconix = "0.2.1"
+emtweaks = "0.1.5"
+lovely_options = "0.1.0"
+skills_unleashed = "0.1.6"
 title_plus = "0.1.1"
+worldset = "0.1.0"
