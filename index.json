@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-30T13:09:31Z",
+  "generated": "2026-12-01T12:43:32Z",
   "name": "Penchev",
   "mods": [
     {
@@ -127,6 +127,22 @@
           },
           "published": "2026-11-30",
           "changes": "New description."
+        },
+        {
+          "version": "0.3.0",
+          "kyubu": "^1.6",
+          "sides": [
+            "client",
+            "server"
+          ],
+          "url": "mods/draconix/draconix-0.3.0.zip",
+          "size": 8486999,
+          "sha256": "ee45b027e9ad0c8d78816c3c258493b049edf54ccbc6e8761a79a740f0e7166e",
+          "dependencies": {
+            "emtweaks": "^0.1.4"
+          },
+          "published": "2026-12-01",
+          "changes": "Riding: attacking now ends the ride and attacks, as on the game's own mounts."
         }
       ]
     },
