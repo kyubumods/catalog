@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-07T11:43:30Z",
+  "generated": "2026-12-07T11:56:46Z",
   "name": "Penchev",
   "mods": [
     {
@@ -9,7 +9,7 @@
       "authors": [
         "Sim"
       ],
-      "description": "Staedte, Bergdoerfer, Luftschiffe, Haendler, eigene Biome, Wesen, GemForge und mehr. Kyubu-Fassung mit Netzwerk-Sicherheitsfix. Third-party mod, source: github.com/kyubumods/AdventureMod-2.0.0-for-Kyubu-Launcher",
+      "description": "Cities, mountain villages, airships, merchants, new biomes and creatures, GemForge and more. Kyubu build with a network security fix. Third-party mod, source: github.com/kyubumods/AdventureMod-2.0.0-for-Kyubu-Launcher",
       "versions": [
         {
           "version": "2.2.0",
@@ -27,6 +27,24 @@
           "source": {
             "repo": "https://github.com/kyubumods/AdventureMod-2.0.0-for-Kyubu-Launcher",
             "commit": "ef2c34175eba173b625c529577fd6f922d247214"
+          }
+        },
+        {
+          "version": "2.2.1",
+          "kyubu": "^1.6",
+          "sides": [
+            "client",
+            "server"
+          ],
+          "url": "mods/adventuremod/adventuremod-2.2.1.zip",
+          "size": 7096755,
+          "sha256": "a3f5c875e7066be89b81f7418d27482be138f75b760ef21f6468893c33acb092",
+          "dependencies": {},
+          "published": "2026-12-07",
+          "changes": "",
+          "source": {
+            "repo": "https://github.com/kyubumods/AdventureMod-2.0.0-for-Kyubu-Launcher",
+            "commit": "cd79fbd03e83eb0b958fc986e5eb72d474470017"
           }
         }
       ],

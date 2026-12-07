@@ -34,6 +34,36 @@
         "package_sha256": "8c6328e62012eda0cee2e5fc6ecbbaf34b46b0427a7ab407481887e8de82bf6c",
         "sdk": "1.6",
         "source_hash": "3e56ede7678b10ac5e412661aca71d20c5b1d4924854b71e3c29ca22bb5a4a09"
+      },
+      "2.2.1": {
+        "accepted": {
+          "DLLIMPORT:adventuremod.dll": "Windows libraries for the mod's editor windows, pictures, sound and LAN",
+          "DYNLOAD:src/08_Oberflaeche/NativeUi.cpp": "DirectInput keyboard hook while typing",
+          "DYNLOAD:src/Cw/Schutz.cpp": "crash fix for DLL unloading",
+          "DYNLOAD:src/Cw/Seh.cpp": "the mod's own exception handling",
+          "IMPORT:adventuremod.dll": "WSAStartup, used to list the PC's own LAN addresses",
+          "NETWORK:src/07_Netz/Lan.cpp": "looks up the PC's own LAN addresses",
+          "PEB:src/Cw/Seh.cpp": "the mod's own exception handling",
+          "PROCESS:src/07_Netz/Lan.cpp": "starts the game's Server.exe for LAN play",
+          "PROCESS:src/09_Lab/AetherLab.cpp": "opens the mod's own folder and settings file",
+          "PROCESS:src/09_Lab/LabWindow.cpp": "opens the mod's own previews, folder and log"
+        },
+        "approved": "2026-12-07",
+        "commit": "cd79fbd03e83eb0b958fc986e5eb72d474470017",
+        "libs": [
+          "gdiplus",
+          "ws2_32",
+          "gdi32",
+          "comctl32",
+          "comdlg32",
+          "winmm",
+          "user32",
+          "shell32"
+        ],
+        "masm_intel": false,
+        "package_sha256": "a3f5c875e7066be89b81f7418d27482be138f75b760ef21f6468893c33acb092",
+        "sdk": "1.6",
+        "source_hash": "ee3dd8eff8e70e2f17fd1b51a50914f5a7efe03bc403546aad742dede63f3bd5"
       }
     }
   }
