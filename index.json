@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-07T15:53:31Z",
+  "generated": "2026-12-07T17:26:14Z",
   "name": "Penchev",
   "mods": [
     {
@@ -208,6 +208,22 @@
           },
           "published": "2026-12-01",
           "changes": "Riding: attacking now ends the ride and attacks, as on the game's own mounts."
+        },
+        {
+          "version": "0.3.1",
+          "kyubu": "^1.6",
+          "sides": [
+            "client",
+            "server"
+          ],
+          "url": "mods/draconix/draconix-0.3.1.zip",
+          "size": 8492237,
+          "sha256": "5b5577f3425914ccfec8baa34e9984c7214fff50e2f05b3f7557c53a1cb41820",
+          "dependencies": {
+            "emtweaks": "^0.1.4"
+          },
+          "published": "2026-12-07",
+          "changes": "Fixed the dragon having no body, attacks, effects or music when installed from ModManager. A den's dragon no longer vanishes when you die far from it, and its health bar stays right after a leap. Your dragon pet now dies with you, leaves a sleeping dragon alone, stays beside you inside dens and shows its body on servers. Dens have more headroom near the walls."
         }
       ]
     },
