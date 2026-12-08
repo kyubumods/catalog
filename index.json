@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-07T17:26:14Z",
+  "generated": "2026-12-08T08:40:36Z",
   "name": "Penchev",
   "mods": [
     {
@@ -586,6 +586,22 @@
           },
           "published": "2026-11-30",
           "changes": "Uppercut: a launched enemy no longer hovers and slides above the ground without landing. Taunt: the mark over a very large creature is no longer huge."
+        },
+        {
+          "version": "0.1.7",
+          "kyubu": "^1.6",
+          "sides": [
+            "client",
+            "server"
+          ],
+          "url": "mods/skills_unleashed/skills_unleashed-0.1.7.zip",
+          "size": 1597870,
+          "sha256": "2da1c43d6364b7892205314961994bf8d4ffe01a44ee357b50d38f3813ab9c6d",
+          "dependencies": {
+            "emtweaks": "^0.1"
+          },
+          "published": "2026-12-08",
+          "changes": "Assassin, Shadow Strike: each shadow deals 25% less flat damage, plus 3% of the enemy's missing health (that bonus is at most 4 times the flat damage). The damage of each hit now varies by up to 25% either way. The cooldown is 50% longer."
         }
       ]
     },
