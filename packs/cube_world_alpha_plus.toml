@@ -1,6 +1,6 @@
 id = "cube_world_alpha_plus"
 name = "Cube World Alpha Plus"
-version = "0.1.7"
+version = "1.0.0"
 authors = ["Penchev"]
 description = "The official Cube World Alpha Plus modpack, adds various vanilla-like content to enhance the player's journey"
 kyubu = "^1.7"

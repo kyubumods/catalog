@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-08T15:19:36Z",
+  "generated": "2026-12-08T16:53:30Z",
   "name": "Penchev",
   "mods": [
     {
@@ -711,7 +711,7 @@
       "authors": [
         "Penchev"
       ],
-      "version": "0.1.7",
+      "version": "1.0.0",
       "description": "The official Cube World Alpha Plus modpack, adds various vanilla-like content to enhance the player's journey",
       "kyubu": "^1.7",
       "mods": {
