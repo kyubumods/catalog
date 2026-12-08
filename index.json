@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-08T08:40:36Z",
+  "generated": "2026-12-08T15:18:12Z",
   "name": "Penchev",
   "mods": [
     {
@@ -224,6 +224,22 @@
           },
           "published": "2026-12-07",
           "changes": "Fixed the dragon having no body, attacks, effects or music when installed from ModManager. A den's dragon no longer vanishes when you die far from it, and its health bar stays right after a leap. Your dragon pet now dies with you, leaves a sleeping dragon alone, stays beside you inside dens and shows its body on servers. Dens have more headroom near the walls."
+        },
+        {
+          "version": "0.4.0",
+          "kyubu": "^1.7",
+          "sides": [
+            "client",
+            "server"
+          ],
+          "url": "mods/draconix/draconix-0.4.0.zip",
+          "size": 8485942,
+          "sha256": "f20e6b6cccf45fe9c78488744916f3ae97491ec1b88121dfad34fa42772d5993",
+          "dependencies": {
+            "emtweaks": "^0.1.4"
+          },
+          "published": "2026-12-08",
+          "changes": "The dragons, their pets and their eggs are now creature types of their own. Fixed: a den's dragon could be level 1, and a hit on a sleeping dragon showed a damage number. A dragon pet hatched with an earlier version becomes the game's ordinary Dragon pet. Needs Kyubu 1.1.1."
         }
       ]
     },
