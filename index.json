@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-08T15:18:12Z",
+  "generated": "2026-12-08T15:19:11Z",
   "name": "Penchev",
   "mods": [
     {
@@ -302,6 +302,29 @@
           "dependencies": {},
           "published": "2026-11-30",
           "changes": "New effects for other mods: small solid pieces that fly off and fall, the game's metal shimmer on chosen blocks, and see-through models that can be made solid. Up to 64 see-through models can be shown at once, up from 16."
+        }
+      ]
+    },
+    {
+      "id": "freecam",
+      "name": "Freecam",
+      "authors": [
+        "Penchev"
+      ],
+      "description": "Hides the HUD with F3 and opens a camera panel with F4: a free, locked, following or turning camera.",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "kyubu": "^1.7",
+          "sides": [
+            "client"
+          ],
+          "url": "mods/freecam/freecam-0.1.0.zip",
+          "size": 157540,
+          "sha256": "4356c19ba89801c2def84bbade4999cb07363b4f945deecdb3abf2e599bd0294",
+          "dependencies": {},
+          "published": "2026-12-08",
+          "changes": "First release. F3 hides the HUD; F4 opens a camera panel with free, locked, following and scenery cameras, and `freecam:path` in the console plays camera moves."
         }
       ]
     },
